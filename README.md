@@ -79,28 +79,6 @@ Tenho grande interesse em desenvolvimento de software e estou sempre aprimorando
   </tr> 
 </table>
 
-## 📊 Estatísticas do GitHub
-
-<div align="center"> 
-  <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=eduleaop&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" /> 
-  <img height="180" alt="Linguagens mais utilizadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduleaop&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8" />
-
-  <br/><br/>
-
-  <img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=eduleaop&theme=tokyonight&locale=pt_BR&hide_border=true" />
-
-  <br/><br/>
-
-  <img alt="Troféus do GitHub" src="https://github-profile-trophy.vercel.app/?username=eduleaop&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" /> 
-</div>
-
-## 🎯 Objetivos
-
-- [x] Concluir o Técnico em Eletrônica
-- [x] Ingressar na faculdade de Desenvolvimento de Software
-- [ ] Concluir o curso de DSM na FATEC
-- [ ] Conquistar a primeira oportunidade na área de tecnologia
-
 <div align="center">
   <br/>
   💬 Obrigado por visitar meu perfil!
