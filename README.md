@@ -15,7 +15,6 @@ Tenho grande interesse em desenvolvimento de software e estou sempre aprimorando
 - 🌱 Aprofundando meus conhecimentos em **React, Next.js e TypeScript**.
 - 🛠️ Venho do mundo da eletrônica, o que me dá uma excelente base de lógica e hardware.
 - 💬 Pergunte-me sobre web, Linux e tecnologia em geral.
-- ⚡ Curiosidade: gosto de entender como as coisas funcionam "por baixo dos panos".
 
 ## 🎓 Formação
 
